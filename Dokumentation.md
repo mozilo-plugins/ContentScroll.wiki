@@ -10,7 +10,7 @@ Folgende Vorraussetzungen sind für das ContentScroll Plugin notwendig:
 - Aktiviertes Javascript im Browser
 
 ## Download
-[ContentScroll-master.zip](https://github.com/devmount-mozilo/ContentScroll/archive/master.zip) [~87 KB]
+[ContentScroll-master.zip](https://github.com/devmount-mozilo/ContentScroll/archive/master.zip) [~86 KB]
 
 ## Installation
 
